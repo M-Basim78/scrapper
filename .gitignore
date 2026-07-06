@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Data / caches / debug artifacts
+data/
+*.db
+backend/debug/
+*.png
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
